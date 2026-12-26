@@ -1,1 +1,1 @@
-import{c as e,l as t,s as n,u as r}from"./shared-lib.BI9n7SXR.mjs";t();export{n as __FramerMetadata__,e as getSnippets,r as snippetsSorting};
+import{c as e,l as t,s as n,u as r}from"./shared-lib.v3.mjs";t();export{n as __FramerMetadata__,e as getSnippets,r as snippetsSorting};
